@@ -1,0 +1,20 @@
+{
+  "name": "discord-all-in-one-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Discord server bot for music, help requests, moderation, and announcements.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/commands.js && node --check src/config.js && node --check src/music.js && node --check src/permissions.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "@distube/ytdl-core": "^5.2.3",
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.6.1"
+  }
+}
