@@ -14,6 +14,7 @@ Discord.js bot for music, voice help requests, moderator tools, announcements, a
    - `MOD_ROLE_ID`: optional moderator role. Members with Manage Server are moderators too.
    - `JAIL_ROLE_ID`: optional role used by `/jail` and `/unjail`.
    - `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`: optional Spotify developer app credentials, required only for Spotify track links.
+   - `YOUTUBE_COOKIE`: optional signed-in YouTube `Cookie` header. Set this when YouTube blocks the VPS IP with "Sign in to confirm you're not a bot". Copy the full `Cookie` header from a logged-in YouTube browser session; keep it secret and refresh it when playback stops.
    - `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`: optional ElevenLabs credentials, required for `/tts`. The selected voice must be available to API use on your ElevenLabs plan. Add them to `.env`; do not share the API key.
 4. Invite the bot with `applications.commands` and `bot` scopes. Grant only the permissions it needs: View Channels, Send Messages, Embed Links, Connect, Speak, Manage Messages (optional), Manage Roles, Kick Members, Ban Members, Moderate Members, and Move Members. Keep the bot role above the roles it must manage.
 5. In the Developer Portal, enable the **Server Members** and **Message Content** privileged intents. Message Content is required for automatically speaking messages typed in a voice channel's chat. Voice states are also required.

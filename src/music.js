@@ -14,7 +14,9 @@ const config = require("./config");
 
 const queues = new Map();
 const ttsGenerationQueues = new Map();
-const youtube = new Ytdl();
+const youtube = new Ytdl({
+  cookie: config.youtubeCookie || undefined
+});
 let spotifyAccessToken = null;
 let spotifyTokenExpiresAt = 0;
 

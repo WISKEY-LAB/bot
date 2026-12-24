@@ -22,6 +22,7 @@ const config = {
   jailRoleId: process.env.JAIL_ROLE_ID || null,
   spotifyClientId: process.env.SPOTIFY_CLIENT_ID || null,
   spotifyClientSecret: process.env.SPOTIFY_CLIENT_SECRET || null,
+  youtubeCookie: process.env.YOUTUBE_COOKIE || null,
   elevenLabsApiKey: process.env.ELEVENLABS_API_KEY || null,
   elevenLabsVoiceId: process.env.ELEVENLABS_VOICE_ID || null,
   spamLimit: readPositiveInteger("SPAM_LIMIT", 6),
